@@ -123,7 +123,7 @@ async function main() {
       cookieAccountIds: cookieIds,
       savedAccounts: savedAccounts(accounts),
       awsCookies: aws.length,
-      dataDir: DIR,
+      accountsDir: DIR,
       tabs: urls.map((u) => u.split('?')[0]),
     }, null, 2));
     session.ws.close();
