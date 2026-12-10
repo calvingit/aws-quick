@@ -1,0 +1,10 @@
+{
+  "001": {
+    "email": "user001@example.com",
+    "accountId": "111111111111"
+  },
+  "002": {
+    "email": "user002@example.com",
+    "accountId": "222222222222"
+  }
+}

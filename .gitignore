@@ -1,0 +1,13 @@
+node_modules/
+data/
+*.png
+state.json
+accounts.json
+cdp-profile*/
+chrome-profile/
+cookie-snapshots/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
